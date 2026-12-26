@@ -1,0 +1,18 @@
+star,also_known_as,ra_deg,dec_deg,magnitude,star_type,period_d,period_err_d,t0_bjd_tdb,t0_err_d,transit_length_h,depth_ppm,depth_err_ppm,planet_radius_earth_about,dips,quarters,strength_weakest,nasa_planet_or_candidate_at_star,why
+KIC 9811915,KOI-7232,281.22943,46.68181,15.612,orange dwarf,3.484119,2.6e-05,2455610.272,0.0065,1.7,267,37,1.49,168,9,6.93,yes,"below 7 sigma; planet star, probably real; nine quarters of light"
+KIC 12116380,Kepler-1123,294.51773,50.67039,14.822,orange dwarf,8.221932,6.9e-05,2455650.923,0.0093,1.43,196,22,1.23,145,17,6.92,yes,"below 7 sigma; planet star, but the dips in the second half of the four years are more than twice as deep as in the first (3.2 sigma)"
+KIC 7009179,,282.12437,42.56785,14.431,orange dwarf,2.90788,,2455693.535,,2.19,59,9,0.61,444,17,6.86,no,below 7 sigma; probably a close double star (Gaia RUWE 10)
+KIC 10190873,,283.76758,47.244,15.474,orange dwarf,1.20953,9e-06,2455699.654,0.004,1.42,71,10,0.64,1069,17,6.85,no,below 7 sigma; three other stars have clocks that agree in part
+KIC 7983449,,298.76553,43.77435,15.562,orange dwarf,3.37261,,2455694.056,,2.08,142,21,1.0,318,14,6.83,no,below 7 sigma; the year is a fifth of the 16.9 days in which the star turns
+KIC 10064256,Kepler-1692,286.92418,47.05371,14.52,orange dwarf,11.185223,6.6e-05,2455718.582,0.0045,1.38,106,16,0.93,114,17,6.82,yes,"below 7 sigma; planet star, probably real"
+KIC 8564020,,293.42792,44.69551,13.654,orange dwarf,11.74125,,2455696.047,,2.57,63,8,0.75,109,17,6.78,no,below 7 sigma
+KIC 5962262,Kepler-1966,292.46378,41.29904,14.79,orange dwarf,12.183482,0.000113,2455647.295,0.0096,3.22,114,17,0.85,99,17,6.75,yes,"below 7 sigma; planet star, probably real; the star is probably a close double (Gaia RUWE 2.67, LAMOST)"
+KIC 10974176,,291.11282,48.47502,15.554,orange dwarf,2.99293,2.9e-05,2455704.251,0.0046,1.85,92,13,0.74,435,17,6.66,no,below 7 sigma
+KIC 9174862,,298.58284,45.51823,15.995,orange dwarf,3.29666,,2455694.771,,1.22,230,35,1.28,384,17,6.56,no,below 7 sigma
+KIC 6366817,,292.7253,41.71939,14.347,orange dwarf,1.67267,,2455694.33,,1.29,40,6,0.55,771,17,6.47,no,below 7 sigma; only NASA's lists and Caceres et al. (2019) were searched for earlier reports
+KIC 6715368,,297.71174,42.16166,15.069,orange dwarf,2.76785,,2455693.674,,2.52,62,10,0.71,456,17,6.41,no,below 7 sigma; Roman shows a faint star 1.0 arcsec away
+KIC 11393970,,286.81468,49.2071,15.448,orange dwarf,5.632,,2455695.72,,1.53,162,25,1.1,179,14,6.35,no,below 7 sigma; only NASA's lists and Caceres et al. (2019) were searched for earlier reports
+KIC 9701450,,287.61865,46.40343,14.94,orange dwarf,11.06564,,2455697.22,,2.18,126,19,0.93,110,17,6.33,no,below 7 sigma
+KIC 6224166,,296.99734,41.58904,15.886,red dwarf,0.8719,,2455692.98,,1.22,95,14,0.5,1467,17,6.31,no,"below 7 sigma; Caceres et al. (2019, VizieR J/AJ/158/58) have the same year as strongest period of the star; only NASA's lists and that table were searched for earlier reports"
+KIC 9136993,,282.88803,45.51932,16.723,red dwarf,3.24297,,2455693.442,,1.02,1361,174,1.74,25,1,7.71,no,light from a single quarter only; star of Marion-G31
+KIC 8702130,,296.42899,44.82513,15.903,red dwarf,4.75278,,2456415.192,,0.91,1303,208,1.74,4,1,6.11,no,light from a single quarter only; set aside in the first Marion paper too

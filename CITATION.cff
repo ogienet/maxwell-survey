@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite the paper that lists the find, and this repository. Where somebody else reported a find first, please cite them."
+title: "The Maxwell Survey: small planet candidates in the light of Kepler"
+abstract: "Tables, light curves and programs of a search for small planets around orange dwarfs of the first Kepler field. It carries on the Marion Survey. None of the finds is confirmed. Claude, an AI model made by Anthropic, ran the search and wrote the code and the texts."
+type: dataset
+authors:
+  - family-names: Peyton
+    given-names: Jason
+    orcid: "https://orcid.org/0009-0000-3123-2144"
+    affiliation: "Independent Researcher, Long Beach, California"
+repository-code: "https://github.com/ogienet/maxwell-survey"
+url: "https://ogiebo.net"
+license: CC-BY-4.0
+date-released: 2026-12-26
+keywords:
+  - exoplanets
+  - transits
+  - orange dwarfs
+  - Kepler
+preferred-citation:
+  type: article
+  title: "The Maxwell Survey I: small planet candidates around orange dwarfs of the first Kepler field"
+  authors:
+    - family-names: Peyton
+      given-names: Jason
+      orcid: "https://orcid.org/0009-0000-3123-2144"
+  journal: alphaXiv
+  year: 2026
+  month: 12
+  url: "https://www.alphaxiv.org/abs/2612.maxwell-survey-i-small-planets-kepler-orange-dwarfs"
+  notes: "Preprint, not peer reviewed."
