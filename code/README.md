@@ -12,3 +12,4 @@
 | `6_neighbors` | Finds faint neighbors in the pictures of the Roman Space Telescope and in Gaia's Data Release 4 |
 | `7_telescope_and_seasons` | Compares the dips with the moments when Kepler unloaded its reaction wheels (`unloading.py` works out what these moments add to each dip), and the four seasons with each other |
 | `8_figures_and_tables` | Makes the figures, the tables and the light curve files |
+| `9_version_2` | Two tests for version 2 of the paper: the light of Maxwell-141 b halfway between its dips (`half_a_year_later.py`), and the search for the 11 stars in the index of DataCite, which holds the works on Zenodo as well (`datacite_lookup.py`) |

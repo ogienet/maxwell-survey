@@ -1,10 +1,10 @@
 # Maxwell Survey, Data Release 1
 
-**11 small planet candidates around 11 orange dwarfs of the first Kepler field, 17 signals without a number, and the tests behind them.** None of the candidates is confirmed.
+**11 small planet candidates around 11 orange dwarfs of the first Kepler field, 17 signals without a number, and the tests behind them.** None of the candidates is confirmed. Eight are new as far as we know, and Nicholas Hernandez had the signals of the other three before us.
 
 - Author: Jason Peyton ([ORCID 0009-0000-3123-2144](https://orcid.org/0009-0000-3123-2144)), Maxwell Survey, Long Beach, California (ogiebo@gmail.com)
 - Date: December 26, 2026
-- Version: 1.0
+- Version: 1.1 (see the end)
 - License: Creative Commons Attribution 4.0 (CC BY 4.0). Use it for anything, and name the source.
 
 ## What to know first
@@ -44,3 +44,9 @@
 - `excluded_sigma`: how much worse the neighbor fits that place than the star does
 - `odds_not_a_planet_of_this_star`: mostly the case of a real planet that circles an unseen companion of the star
 - `evidence`: fair if the star has another transiting planet or candidate, thin otherwise
+- `new_as_far_as_we_know`: no if somebody had the signal before us
+- `earlier_hint`: who had it, or a trace of it, when and where, with a link
+
+## Changes
+
+**Version 1.1, December 26, 2026.** In `maxwell_candidates_1.csv`, `new_as_far_as_we_know` now says no for Maxwell-134 d, 140 c and 142 b, and the column `earlier_hint` is new. No measured value changed.
