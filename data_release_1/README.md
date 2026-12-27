@@ -4,7 +4,7 @@
 
 - Author: Jason Peyton ([ORCID 0009-0000-3123-2144](https://orcid.org/0009-0000-3123-2144)), Maxwell Survey, Long Beach, California (ogiebo@gmail.com)
 - Date: December 26, 2026
-- Version: 1.1 (see the end)
+- Version: 1.2 (see the end)
 - License: Creative Commons Attribution 4.0 (CC BY 4.0). Use it for anything, and name the source.
 
 ## What to know first
@@ -23,7 +23,8 @@
 | `maxwell_candidates_1.csv` | The 11 candidates, one row each (the same as `../candidates.csv`) |
 | `signals_set_aside_1.csv` | The 17 signals without a number, with the reason (the same as `../signals_set_aside.csv`) |
 | `counts_by_score_1.csv` | How many signals the search finds in the real light and upside down, by score. Signals with the clock of a known planet, candidate or eclipsing pair of the same star are left out on both sides. |
-| `fake_planets_1.csv` | The 5,675 fake planets that crossed their star at least three times, by size and year: how many there were, which share the search found, and which share met all limits at a score of 7. The single results will follow. |
+| `fake_planets_1.csv` | The 5,675 fake planets that crossed their star at least three times, by size and year: how many there were, which share the search found, and which share met all limits at a score of 7 |
+| `fake_planets_1_single_results.csv` | All 6,000 fake planets, one row each: the star (`kic`), the year, the size, how far from the middle of the star the planet crosses (`impact_parameter`), the length of a transit, the time of one transit, and how many transits fall on dates with light. `score_at_true_clock` is the score at the planet's true clock, and `score_found` the one that the search gave it. `found` and `within_all_limits` say 1 for yes and 0 for no. `waves_taken_out` counts the waves of the star's own light that the search took out first, and `single_dips` the lone dips that it cut out: a star with any wave or with more than one lone dip does not meet the limits. The 325 planets with fewer than three transits were not searched, so they have no scores. |
 | `raw_pixels_1.csv` | All 353 real and 416 upside-down signals, measured in Kepler's raw pixels. `place_chi2_difference` says how much better another place than the star fits the loss of light. A signal passes with a strength of 6 or more and a value below 16. |
 | `second_check_1.csv` | All 160 signals of the two rounds of the second check: what each one was, its strength in three ways of adding up the light in both measurements, its two halves, the place where the light is lost, and the verdict |
 | `folded_dips_1.csv` | The points and lines of the figure with the folded dips |
@@ -48,5 +49,7 @@
 - `earlier_hint`: who had it, or a trace of it, when and where, with a link
 
 ## Changes
+
+**Version 1.2, December 26, 2026.** The single results of the 6,000 fake planets are new: `fake_planets_1_single_results.csv`. Their program is now complete as well. No other table changed.
 
 **Version 1.1, December 26, 2026.** In `maxwell_candidates_1.csv`, `new_as_far_as_we_know` now says no for Maxwell-134 d, 140 c and 142 b, and the column `earlier_hint` is new. No measured value changed.
