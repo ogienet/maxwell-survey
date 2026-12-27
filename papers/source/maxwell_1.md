@@ -1,10 +1,10 @@
 # The Maxwell Survey I: small planet candidates around orange dwarfs of the first Kepler field
 
-Version 2, December 26, 2026 · Jason Peyton (ORCID [0009-0000-3123-2144](https://orcid.org/0009-0000-3123-2144))
+Version 3, December 26, 2026 · Jason Peyton (ORCID [0009-0000-3123-2144](https://orcid.org/0009-0000-3123-2144))
 
 Maxwell Survey, Long Beach, California · ogiebo@gmail.com
 
-This version corrects the first one, posted earlier on the same day. The candidates, their numbers and their measured values are the same. Nicholas Hernandez had three of the signals before us, and Sections 5 and 6 say so. A list near the end says what changed.
+Versions 1 and 2 were posted earlier on the same day. The candidates, their numbers and their measured values are the same in all three. Since version 2, Sections 5 and 6 say that Nicholas Hernandez had three of the signals before us. Version 3 changes one sentence on the data. Two lists near the end say what changed.
 
 ## Abstract
 
@@ -230,9 +230,15 @@ The best sign that many of them are real is where they are. Five of the 11 circl
 
 **Use of AI.** Jason Peyton, an amateur astronomer, started the survey, asked for this search and set its goals. Claude, an AI model made by Anthropic (Claude Opus 5.6), designed and ran the search, wrote the code, made the figures and drafted this text. Another instance of the same model wrote the program for the second check, and a further one checked the text against the tables. They may share the same blind spots. No professional astronomer has reviewed the work yet, and it needs that review before it goes to a journal.
 
-**Data.** Every measurement comes from public archives: MAST for the Kepler light and the Roman pictures, the ESA Gaia archive, and 2MASS. Maxwell Survey Data Release 1, which goes with this paper, is public at [github.com/ogienet/maxwell-survey](https://github.com/ogienet/maxwell-survey). It holds the tables, the results of the second check for all 160 signals, the light curves, the folded dips, the neighbors, the figures and the code. The single results of the 6,000 fake planets will follow. The four papers and data releases of the Marion Survey are at [github.com/ogienet/marion-survey](https://github.com/ogienet/marion-survey).
+**Data.** Every measurement comes from public archives: MAST for the Kepler light and the Roman pictures, the ESA Gaia archive, and 2MASS. Maxwell Survey Data Release 1, which goes with this paper, is public at [github.com/ogienet/maxwell-survey](https://github.com/ogienet/maxwell-survey). It holds the tables, the results of the second check for all 160 signals, the light curves, the folded dips, the neighbors, the figures and the code. The single results of the 6,000 fake planets are there as well, in the file fake_planets_1_single_results.csv. The four papers and data releases of the Marion Survey are at [github.com/ogienet/marion-survey](https://github.com/ogienet/marion-survey).
 
 **Acknowledgments.** This work uses data from the Kepler mission, which was funded by NASA’s Science Mission Directorate, and pictures of the Nancy Grace Roman Space Telescope, a NASA mission (program 1087). Both were obtained from the MAST archive at the Space Telescope Science Institute. It also uses data from the ESA mission Gaia, processed by the Gaia Data Processing and Analysis Consortium, and from the Two Micron All Sky Survey, a joint project of the University of Massachusetts and IPAC/Caltech, funded by NASA and the National Science Foundation. It made use of the NASA Exoplanet Archive and the Exoplanet Follow-up Observation Program website, both operated by Caltech under contract with NASA, and of the VizieR catalog service of the CDS in Strasbourg. We thank the volunteers of Planet Hunters, Brian Jordan, who was first to look in Roman's pictures for neighbors of Kepler's planet stars, and Nicholas Hernandez, who works in the open, so that we could see that he had three of the signals first. Software: asdf, astropy, batman, gwcs, matplotlib, numba, numpy, pandas, scipy and TRICERATOPS.
+
+## Changes in version 3
+
+- **Data.** Version 2 said that the single results of the 6,000 fake planets would follow. They are public now, and the part on the data names the file.
+
+Nothing else changed.
 
 ## Changes in version 2
 

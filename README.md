@@ -1,6 +1,6 @@
 # The Maxwell Survey: small planet candidates in the light of Kepler
 
-This repository goes with the first paper of the Maxwell Survey, posted on alphaXiv on December 26, 2026, and corrected on the same day: [The Maxwell Survey I: small planet candidates around orange dwarfs of the first Kepler field](https://www.alphaxiv.org/abs/2612.maxwell-survey-i-small-planets-kepler-orange-dwarfs). The link leads to the newest version, and the older one stays online.
+This repository goes with the first paper of the Maxwell Survey, posted on alphaXiv on December 26, 2026, and last corrected on the same day: [The Maxwell Survey I: small planet candidates around orange dwarfs of the first Kepler field](https://www.alphaxiv.org/abs/2612.maxwell-survey-i-small-planets-kepler-orange-dwarfs). The link leads to the newest version, and the older ones stay online.
 
 **These are candidates, not confirmed planets.** No other telescope has seen them, no mass has been measured, and no professional astronomer has reviewed the work yet. All 11 are close to the noise. Light turned upside down, where no signal can be a planet, gives nothing above our limit, but up to three false alarms among the 11 would still fit. The case for the 11 rests on one program, and we chose the limit after we had seen the first results. About two of the 11 may circle an unseen companion of their star and be larger than listed.
 
@@ -47,6 +47,12 @@ Fifteen more signals stop just below the limit of 7σ. Light turned upside down 
 - `code/`: the programs
 
 ## Corrections
+
+**December 26, 2026, version 3 of the paper**
+
+- **Fake planets.** Version 2 said that the single results of the 6,000 fake planets would follow. They have been here since version 1.2 of the data release, in `data_release_1/fake_planets_1_single_results.csv`, and the paper names the file now.
+
+Nothing else in the paper changed.
 
 **December 26, 2026, version 2 of the paper**
 
